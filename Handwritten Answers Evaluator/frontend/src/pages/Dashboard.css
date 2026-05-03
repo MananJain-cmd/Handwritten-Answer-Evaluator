@@ -1,0 +1,82 @@
+.dashboard {
+  animation: fadeIn 1s ease-in;
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  color: var(--primary);
+}
+.hero h1 span {
+  color: var(--accent-pink);
+}
+.hero p {
+  max-width: 700px;
+  margin: 1rem auto;
+  font-size: 1.2rem;
+  color: var(--secondary);
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+.feature-card {
+  flex: 1;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+.feature-card .icon {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.flowchart {
+  margin-top: 3rem;
+  text-align: center;
+}
+.flowchart h2 {
+  margin-bottom: 1.5rem;
+  color: var(--primary);
+}
+.flow-steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+.flow-step {
+  background: var(--white);
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-weight: 600;
+  transition: transform 0.3s ease;
+}
+.flow-step:hover {
+  transform: scale(1.05);
+  background: #f3f4f6;
+}
+.arrow {
+  font-size: 1.5rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
