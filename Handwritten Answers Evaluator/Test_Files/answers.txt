@@ -1,0 +1,5 @@
+1. Java is a programming language used to build applications.
+2. A variable is a container used to store data values.
+3. A loop is used to repeat a block of code multiple times.
+4. An array is a collection of elements of the same type stored in a single variable.
+5. OOP (Object-Oriented Programming) is a programming paradigm based on objects and classes.

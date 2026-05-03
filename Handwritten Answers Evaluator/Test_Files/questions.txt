@@ -1,0 +1,5 @@
+1. What is Java?
+2. What is a variable?
+3. What is a loop?
+4. What is an array?
+5. What is OOP?
