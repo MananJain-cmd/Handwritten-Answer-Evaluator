@@ -30,7 +30,8 @@ const storage = multer.diskStorage({
 const upload = multer({ storage: storage });
 
 
-const mongoURI = 'mongodb+srv://rohanrai40679:Shivani8826@cluster0.qhakv4a.mongodb.net/job_board';
+MONGO_URI=mongodb+srv://username:newpassword@cluster0.qhakv4a.mongodb.net/job_board
+PORT=5000
 
 
 mongoose.connect(mongoURI, { useNewUrlParser: true, useUnifiedTopology: true })
